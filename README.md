@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kananpandit02/kananpandit02/main/profile-banner.png" alt="Kanan Pandit — AI/ML Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/kananpandit02/kananpandit02/main/Kanan Pandit AI Portfolio Banner.png" alt="Kanan Pandit — AI/ML Engineer" width="100%" />
 
 # Kanan Pandit
 
