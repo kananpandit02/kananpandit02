@@ -22,14 +22,15 @@ I build Python-based AI applications that combine retrieval, reasoning, tool exe
 
 | Project | Focus | Technologies |
 |---|---|---|
-| [GraphRAG QA](https://github.com/kananpandit02/GRAPHRAG_QA) | Multi-document question answering and grounded retrieval | RAG, BM25, FAISS, Neo4j |
-| [RAG latency exploration](https://github.com/kananpandit02/rag_300ms) | Retrieval performance experiments; 300 ms is a target, not a verified result | Embeddings, vector search, LLMs |
+| [RAG Document Q&A](https://github.com/kananpandit02/rag_qna) | Python prototype for document question answering | Streamlit, FAISS, INSTRUCTOR, FLAN-T5 |
+| [GraphRAG QA](https://github.com/kananpandit02/GRAPHRAG_QA) | Research design; implementation not published in this repository | RAG, BM25, FAISS, Neo4j |
+| [RAG latency exploration](https://github.com/kananpandit02/rag_300ms) | Web presentation of retrieval performance goals; 300 ms is not a verified result | Embeddings, vector search, LLMs |
 | [SDLC Automation](https://github.com/kananpandit02/sdlc_automation) | Local LLM-assisted software development workflow | Python, Ollama |
 | [Wildfire Confidence Prediction](https://github.com/kananpandit02/wildfire_pred_h2o) | Distributed classification using a two-node cluster | Python, H2O, Random Forest |
 | [CycleGAN Streamlit](https://github.com/kananpandit02/cyclegan-streamlit) | Unpaired image-to-image translation | PyTorch, CycleGAN, Streamlit |
 | [EMNIST Classification](https://github.com/kananpandit02/emnist_classification) | Handwritten character classification | Machine Learning, Computer Vision |
 
-[Browse all public repositories](https://github.com/kananpandit02?tab=repositories)
+[Professional portfolio source](https://github.com/kananpandit02/kp_portfolio) · [Browse all public repositories](https://github.com/kananpandit02?tab=repositories)
 
 ## Professional experience
 
