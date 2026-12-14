@@ -1,112 +1,69 @@
-<!--
-  Kanan Pandit | GitHub Profile
-  Focus: production GenAI, agentic systems, retrieval and Voice AI.
--->
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kananpandit02/kananpandit02/main/profile-banner.png" alt="Kanan Pandit — AI/ML Engineer, Generative AI and Agentic Systems" width="100%" />
+<img src="https://raw.githubusercontent.com/kananpandit02/kananpandit02/main/profile-banner.png" alt="Kanan Pandit — AI/ML Engineer" width="100%" />
 
 # Kanan Pandit
 
-### AI/ML Engineer · Generative AI · Agentic Systems · Voice AI
+**AI/ML Engineer | Generative AI | Agentic AI | RAG | Real-time Voice AI**
 
-**I build AI systems that can retrieve, reason, use tools, and communicate.**
+M.Sc. Big Data Analytics · Kolkata, India
 
-<p>
-  <a href="https://kananpanditportfolio.netlify.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/kananpandit02/">LinkedIn</a> ·
-  <a href="mailto:kananpandit02@gmail.com">Email</a>
-</p>
+[Portfolio](https://kananpanditportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kananpandit02/) · [Email](mailto:kananpandit02@gmail.com)
+
+**Open to full-time AI/ML, Generative AI, Agentic AI and Data Science opportunities.**
 
 </div>
 
----
+## About me
 
-## What I work on
+I build Python-based AI applications that combine retrieval, reasoning, tool execution and conversational interfaces. At Rezolve AI, my professional work focuses on multi-agent orchestration, RAG, real-time voice interaction, backend integration and system reliability.
 
-I’m an **AI/ML Engineer at Rezolve AI**, working on practical Generative AI and conversational systems. My work spans LLM-powered agents, retrieval-augmented generation, agent orchestration, API and tool integration, and real-time voice experiences.
+## Featured public projects
 
-I’m especially interested in the engineering behind dependable AI products: **how agents coordinate, retrieve useful context, handle multi-step tasks, and remain reliable in real user conversations.**
+| Project | Focus | Technologies |
+|---|---|---|
+| [GraphRAG QA](https://github.com/kananpandit02/GRAPHRAG_QA) | Multi-document question answering and grounded retrieval | RAG, BM25, FAISS, Neo4j |
+| [RAG latency exploration](https://github.com/kananpandit02/rag_300ms) | Retrieval performance experiments; 300 ms is a target, not a verified result | Embeddings, vector search, LLMs |
+| [SDLC Automation](https://github.com/kananpandit02/sdlc_automation) | Local LLM-assisted software development workflow | Python, Ollama |
+| [Wildfire Confidence Prediction](https://github.com/kananpandit02/wildfire_pred_h2o) | Distributed classification using a two-node cluster | Python, H2O, Random Forest |
+| [CycleGAN Streamlit](https://github.com/kananpandit02/cyclegan-streamlit) | Unpaired image-to-image translation | PyTorch, CycleGAN, Streamlit |
+| [EMNIST Classification](https://github.com/kananpandit02/emnist_classification) | Handwritten character classification | Machine Learning, Computer Vision |
 
-| Focus area | What I build and explore |
+[Browse all public repositories](https://github.com/kananpandit02?tab=repositories)
+
+## Professional experience
+
+**Rezolve AI — AI/ML Engineer** | Apr 2026 – Present  
+**AI/ML Engineering Intern** | Jan 2026 – Apr 2026
+
+- Contributed to production conversational AI systems for restaurant ordering, hospitality and retail.
+- Developed agent workflows involving tools, persistent context, retrieval and multi-step execution.
+- Worked on real-time speech pipelines, turn-taking, dialogue reliability and backend integrations.
+- Automated and validated 205 REST API endpoints through regression testing.
+
+Professional project summaries are provided for context only; proprietary code and client data are not included in this profile.
+
+## Technical toolkit
+
+| Domain | Technologies |
 |---|---|
-| **Agentic AI** | Multi-agent workflows, orchestration, tool calling and task execution |
-| **LLM Applications** | Prompt design, structured outputs, context handling and evaluation |
-| **RAG & GraphRAG** | Document retrieval, semantic search, FAISS, BM25 and knowledge graphs |
-| **Voice AI** | Conversational interfaces, speech pipelines and real-time interaction |
-| **ML & Computer Vision** | Predictive modeling, deep learning and image understanding |
-| **AI Engineering** | Python services, API integration, debugging, testing and reliability |
+| Languages & backend | Python, FastAPI, REST APIs, PostgreSQL, MongoDB, Redis |
+| Generative AI | LLMs, LangGraph, LangChain, MCP, structured outputs, tool calling, prompt engineering |
+| Retrieval | RAG, GraphRAG, hybrid search, FAISS, Weaviate, Neo4j |
+| Voice AI | Pipecat, LiveKit, WebRTC, STT, TTS, VAD |
+| ML & data | PyTorch, scikit-learn, H2O, PySpark, OpenCV, NumPy, Pandas |
+| Engineering | Docker, Kubernetes, Helm, GitHub Actions, Git, pytest |
 
-## Selected work
+## Education & certifications
 
-A selection of projects across Generative AI, retrieval, machine learning and computer vision.
+- **M.Sc. Big Data Analytics** — Ramakrishna Mission Vivekananda Educational and Research Institute (2024–2026)
+- **B.Ed. Mathematics** — West Bengal University of Teachers’ Training (2020–2022)
+- **B.Sc. Mathematics** — Vidyasagar University (2017–2020)
+- **NPTEL:** The Joy of Computing using Python, IIT Ropar — 86%
+- **NPTEL Elite:** Affective Computing, IIT Delhi — 87%
 
-### Generative AI & Retrieval
+## Connect
 
-| Project | What it explores |
-|---|---|
-| [**GraphRAG QA**](https://github.com/kananpandit02/GRAPHRAG_QA) | Multi-document question answering with lexical retrieval, vector search and knowledge-graph reasoning |
-| [**RAG Q&A**](https://github.com/kananpandit02/rag_qna) | Retrieval-augmented question answering |
-| [**RAG 300ms**](https://github.com/kananpandit02/rag_300ms) | Low-latency retrieval-augmented generation experimentation |
+I am interested in building reliable AI systems and contributing to real-world engineering problems.
 
-### Machine Learning & Computer Vision
-
-| Project | What it explores |
-|---|---|
-| [**Wildfire Prediction with H2O**](https://github.com/kananpandit02/wildfire_pred_h2o) | Distributed machine learning with H2O and satellite-observed fire data |
-| [**CycleGAN Streamlit**](https://github.com/kananpandit02/cyclegan-streamlit) | Image-to-image translation with a CycleGAN application |
-| [**EMNIST Classification**](https://github.com/kananpandit02/emnist_classification) | Comparative classification of handwritten characters |
-| [**Hand Gesture Control**](https://github.com/kananpandit02/hand_gesture_control) | Computer-vision-based gesture interaction |
-
-[Explore all repositories →](https://github.com/kananpandit02?tab=repositories)
-
-## Experience
-
-**AI/ML Engineer — Rezolve AI**  
-*January 2026 – Present · Internship followed by full-time role*
-
-- Build and improve conversational AI and agentic workflows for customer-facing product experiences.
-- Contribute to voice-based concierge and ordering experiences in hospitality and food-service scenarios.
-- Work across agent orchestration, API integrations, tools, memory and multi-step workflows.
-- Implement and test loyalty-related assistant capabilities, including points, rewards and redemption flows.
-- Investigate conversation-flow issues, latency and reliability across voice interactions.
-
-## Technology toolkit
-
-**Languages & backend**  
-Python · SQL · FastAPI · Django REST · REST APIs
-
-**Generative AI & orchestration**  
-LLMs · LangGraph · LangChain · RAG · Tool Calling · Prompt Engineering
-
-**Retrieval, data & graphs**  
-FAISS · Sentence Transformers · BM25 · Neo4j · Apache Spark · NetworkX
-
-**Machine Learning & vision**  
-PyTorch · TensorFlow · Scikit-learn · H2O · OpenCV · NLP · Computer Vision
-
-**Voice & AI systems**  
-Pipecat · LiveKit · WebRTC · STT · TTS · Conversational AI
-
-## Education
-
-- **M.Sc. in Big Data Analytics** — Ramakrishna Mission Vivekananda Educational and Research Institute (RKMVERI)
-- **B.Sc. in Mathematics (Honours)** — Vidyasagar University
-
-## Beyond the code
-
-I enjoy exploring how research ideas become usable AI products—especially around agentic workflows, retrieval quality, voice interaction, evaluation and system reliability.
-
-## Find me here
-
-<p align="center">
-  <a href="https://kananpandit02.github.io/">GitHub</a> ·
-  <a href="https://kananpanditportfolio.netlify.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/kananpandit02/">LinkedIn</a> ·
-  <a href="mailto:kananpandit02@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  <i>Building practical AI systems, one problem at a time.</i>
-</p>
+[Professional portfolio](https://kananpanditportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kananpandit02/) · [GitHub](https://github.com/kananpandit02)
