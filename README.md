@@ -8,7 +8,7 @@
 
 M.Sc. Big Data Analytics · Kolkata, India
 
-[Portfolio](https://kananpanditportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kananpandit02/) · [Email](mailto:kananpandit02@gmail.com)
+[Portfolio](https://kananpandit.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kananpandit02/) · [Email](mailto:kananpandit02@gmail.com)
 
 **Open to full-time AI/ML, Generative AI, Agentic AI and Data Science opportunities.**
 
