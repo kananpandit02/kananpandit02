@@ -67,4 +67,4 @@ Professional project summaries are provided for context only; proprietary code a
 
 I am interested in building reliable AI systems and contributing to real-world engineering problems.
 
-[Professional portfolio](https://kananpanditportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kananpandit02/) · [GitHub](https://github.com/kananpandit02)
+[Professional portfolio](https://kananpandit.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kananpandit02/) · [GitHub](https://github.com/kananpandit02)
